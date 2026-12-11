@@ -1,0 +1,29 @@
+[theme]
+base = "dark"
+primaryColor = "#6366F1"
+backgroundColor = "#090E1A"
+secondaryBackgroundColor = "#111827"
+textColor = "#F8FAFC"
+borderColor = "#263244"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+baseFontSize = 16
+baseFontWeight = 400
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap"
+headingFontSizes = ["2.25rem", "1.5rem", "1.25rem", "1.125rem", "1rem", "0.875rem"]
+headingFontWeights = [700, 600, 600, 500, 500, 500]
+greenColor = "#34D399"
+yellowColor = "#FBBF24"
+redColor = "#F87171"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

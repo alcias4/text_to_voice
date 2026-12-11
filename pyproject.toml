@@ -1,0 +1,16 @@
+[project]
+name = "dudascopio-voice-studio"
+version = "1.0.0"
+description = "Generador de voz PTTS con Streamlit"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["streamlit>=1.52,<2", "ptts>=0.8.4,<1", "numpy>=1.26,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

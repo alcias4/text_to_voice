@@ -1,0 +1,6 @@
+[normal] Bienvenidos a Dudascopio. Hoy descubriremos el poder de las matemáticas.
+[curiosidad] ¿Sabías que una decisión aparentemente sencilla puede esconder un problema de optimización?
+[pausa:0.4]
+[drama] Una pequeña decisión puede cambiar el resultado de todo un proceso.
+[susurro] Y ese es el detalle que casi nadie ve.
+[grito] ¡Ahora sí, comencemos!
